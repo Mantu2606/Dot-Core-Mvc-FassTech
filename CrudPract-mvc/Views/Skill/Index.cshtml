@@ -1,0 +1,30 @@
+﻿@model IEnumerable<CrudPract_mvc.Models.Skill>
+
+<h2>Skills</h2>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Add Skill</a>
+</p>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Skill Name</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var skill in Model)
+        {
+            <tr>
+                <td>@skill.Id</td>
+                <td>@skill.SkillName</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@skill.Id" class="btn btn-warning btn-sm">Edit</a>
+                    <a asp-action="Delete" asp-route-id="@skill.Id" class="btn btn-danger btn-sm">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

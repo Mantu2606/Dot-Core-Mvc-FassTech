@@ -1,0 +1,35 @@
+﻿@model IEnumerable<CrudPract_mvc.Models.Employee>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Department</th>
+            <th>Profile Image</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Name</td>
+                <td>@item.Department?.DeptName</td>
+                <td>
+                    @if (!string.IsNullOrEmpty(item.ProfileImage))
+                    {
+                        <img src="@item.ProfileImage" alt="Profile" width="60" height="60" style="border-radius:50%;" />
+                    }
+                    else
+                    {
+                        <img src="~/images/anonymous.png" alt="No Image" width="60" height="60" style="border-radius:50%;" />
+                    }
+                </td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-warning btn-sm">Edit</a>
+                    <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-danger btn-sm">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

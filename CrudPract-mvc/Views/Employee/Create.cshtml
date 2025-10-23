@@ -1,0 +1,53 @@
+﻿@model CrudPract_mvc.Models.Employee
+@using Microsoft.AspNetCore.Mvc.Rendering
+
+@{
+    ViewData["Title"] = "Create Employee";
+    var departments = ViewData["Departments"] as List<CrudPract_mvc.Models.Department>;
+    var skills = ViewData["Skills"] as List<CrudPract_mvc.Models.Skill>;
+}
+<h2>Create Employee</h2>
+
+<form asp-action="Create" enctype="multipart/form-data" method="post">
+    <div class="form-group">
+        <label asp-for="Name" class="control-label"></label>
+        <input asp-for="Name" class="form-control" />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="DepartmentId" class="control-label"></label>
+        <select asp-for="DepartmentId" class="form-control"
+                asp-items="@(new SelectList(departments, "Id", "DeptName"))">
+            <option value="">-- Select Department --</option>
+        </select>
+        <span asp-validation-for="DepartmentId" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label>Skills</label><br />
+        @if (skills != null)
+        {
+            foreach (var skill in skills)
+            {
+                <div class="form-check">
+                    <input type="checkbox" name="selectedSkills" value="@skill.Id" class="form-check-input" />
+                    <label class="form-check-label">@skill.SkillName</label>
+                </div>
+            }
+        }
+    </div>
+
+    <div class="form-group">
+        <label asp-for="ProfileImage"></label>
+        <input type="file" name="profileImage" class="form-control" />
+    </div>
+
+    <button type="submit" class="btn btn-primary">Save</button>
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

@@ -1,0 +1,547 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|d:\\fosstech-mantu(practice)\\crudpract-mvc\\crudpract-mvc\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|solutionrelative:crudpract-mvc\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|d:\\fosstech-mantu(practice)\\crudpract-mvc\\crudpract-mvc\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|solutionrelative:crudpract-mvc\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|d:\\fosstech-mantu(practice)\\crudpract-mvc\\crudpract-mvc\\models\\skill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|solutionrelative:crudpract-mvc\\models\\skill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|d:\\fosstech-mantu(practice)\\crudpract-mvc\\crudpract-mvc\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|solutionrelative:crudpract-mvc\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|d:\\fosstech-mantu(practice)\\crudpract-mvc\\crudpract-mvc\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|solutionrelative:crudpract-mvc\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|d:\\fosstech-mantu(practice)\\crudpract-mvc\\crudpract-mvc\\models\\employeeskill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|solutionrelative:crudpract-mvc\\models\\employeeskill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|d:\\fosstech-mantu(practice)\\crudpract-mvc\\crudpract-mvc\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|solutionrelative:crudpract-mvc\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|d:\\fosstech-mantu(practice)\\crudpract-mvc\\crudpract-mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|solutionrelative:crudpract-mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|d:\\fosstech-mantu(practice)\\crudpract-mvc\\crudpract-mvc\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|solutionrelative:crudpract-mvc\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|d:\\fosstech-mantu(practice)\\crudpract-mvc\\crudpract-mvc\\views\\employee\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|solutionrelative:crudpract-mvc\\views\\employee\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|d:\\fosstech-mantu(practice)\\crudpract-mvc\\crudpract-mvc\\views\\employee\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|solutionrelative:crudpract-mvc\\views\\employee\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|d:\\fosstech-mantu(practice)\\crudpract-mvc\\crudpract-mvc\\controllers\\skillcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|solutionrelative:crudpract-mvc\\controllers\\skillcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|d:\\fosstech-mantu(practice)\\crudpract-mvc\\crudpract-mvc\\views\\skill\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|solutionrelative:crudpract-mvc\\views\\skill\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|d:\\fosstech-mantu(practice)\\crudpract-mvc\\crudpract-mvc\\views\\skill\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|solutionrelative:crudpract-mvc\\views\\skill\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|d:\\fosstech-mantu(practice)\\crudpract-mvc\\crudpract-mvc\\views\\skill\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|solutionrelative:crudpract-mvc\\views\\skill\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|d:\\fosstech-mantu(practice)\\crudpract-mvc\\crudpract-mvc\\views\\skill\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|solutionrelative:crudpract-mvc\\views\\skill\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|d:\\fosstech-mantu(practice)\\crudpract-mvc\\crudpract-mvc\\views\\department\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|solutionrelative:crudpract-mvc\\views\\department\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|d:\\fosstech-mantu(practice)\\crudpract-mvc\\crudpract-mvc\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|solutionrelative:crudpract-mvc\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|d:\\fosstech-mantu(practice)\\crudpract-mvc\\crudpract-mvc\\migrations\\20251022181035_newempl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|solutionrelative:crudpract-mvc\\migrations\\20251022181035_newempl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|d:\\fosstech-mantu(practice)\\crudpract-mvc\\crudpract-mvc\\views\\department\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|solutionrelative:crudpract-mvc\\views\\department\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|d:\\fosstech-mantu(practice)\\crudpract-mvc\\crudpract-mvc\\views\\department\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|solutionrelative:crudpract-mvc\\views\\department\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|d:\\fosstech-mantu(practice)\\crudpract-mvc\\crudpract-mvc\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|solutionrelative:crudpract-mvc\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|d:\\fosstech-mantu(practice)\\crudpract-mvc\\crudpract-mvc\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|solutionrelative:crudpract-mvc\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|d:\\fosstech-mantu(practice)\\crudpract-mvc\\crudpract-mvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|solutionrelative:crudpract-mvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|d:\\fosstech-mantu(practice)\\crudpract-mvc\\crudpract-mvc\\migrations\\20251022134328_deptname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|solutionrelative:crudpract-mvc\\migrations\\20251022134328_deptname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|d:\\fosstech-mantu(practice)\\crudpract-mvc\\crudpract-mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|solutionrelative:crudpract-mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|d:\\fosstech-mantu(practice)\\crudpract-mvc\\crudpract-mvc\\migrations\\20251022122846_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|solutionrelative:crudpract-mvc\\migrations\\20251022122846_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|d:\\fosstech-mantu(practice)\\crudpract-mvc\\crudpract-mvc\\crudpract-mvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|solutionrelative:crudpract-mvc\\crudpract-mvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|d:\\fosstech-mantu(practice)\\crudpract-mvc\\crudpract-mvc\\migrations\\20251022190558_newskiggg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|solutionrelative:crudpract-mvc\\migrations\\20251022190558_newskiggg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|d:\\fosstech-mantu(practice)\\crudpract-mvc\\crudpract-mvc\\migrations\\20251022183832_newskilll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|solutionrelative:crudpract-mvc\\migrations\\20251022183832_newskilll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|d:\\fosstech-mantu(practice)\\crudpract-mvc\\crudpract-mvc\\migrations\\20251022183429_newsk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|solutionrelative:crudpract-mvc\\migrations\\20251022183429_newsk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|d:\\fosstech-mantu(practice)\\crudpract-mvc\\crudpract-mvc\\migrations\\20251022182833_newskill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A597F414-3EC9-43DB-B3D1-82023BBC94E9}|CrudPract-mvc\\CrudPract-mvc.csproj|solutionrelative:crudpract-mvc\\migrations\\20251022182833_newskill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "CrudPract-mvc\\Controllers\\EmployeeController.cs",
+              "ToolTip": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "CrudPract-mvc\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAACoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T12:30:39.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Views\\Employee\\Delete.cshtml",
+              "RelativeDocumentMoniker": "CrudPract-mvc\\Views\\Employee\\Delete.cshtml",
+              "ToolTip": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Views\\Employee\\Delete.cshtml",
+              "RelativeToolTip": "CrudPract-mvc\\Views\\Employee\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T18:49:02.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Program.cs",
+              "RelativeDocumentMoniker": "CrudPract-mvc\\Program.cs",
+              "ToolTip": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Program.cs",
+              "RelativeToolTip": "CrudPract-mvc\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwBQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T12:24:44.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Views\\Employee\\Index.cshtml",
+              "RelativeDocumentMoniker": "CrudPract-mvc\\Views\\Employee\\Index.cshtml",
+              "ToolTip": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Views\\Employee\\Index.cshtml",
+              "RelativeToolTip": "CrudPract-mvc\\Views\\Employee\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T18:47:35.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Views\\Employee\\Create.cshtml",
+              "RelativeDocumentMoniker": "CrudPract-mvc\\Views\\Employee\\Create.cshtml",
+              "ToolTip": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Views\\Employee\\Create.cshtml",
+              "RelativeToolTip": "CrudPract-mvc\\Views\\Employee\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T18:48:21.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Views\\Employee\\Details.cshtml",
+              "RelativeDocumentMoniker": "CrudPract-mvc\\Views\\Employee\\Details.cshtml",
+              "ToolTip": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Views\\Employee\\Details.cshtml",
+              "RelativeToolTip": "CrudPract-mvc\\Views\\Employee\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T18:51:48.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "CrudPract-mvc\\Models\\Employee.cs",
+              "ToolTip": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Models\\Employee.cs",
+              "RelativeToolTip": "CrudPract-mvc\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAawBAAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T12:13:24.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "20251022190558_newskiggg.cs",
+              "DocumentMoniker": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Migrations\\20251022190558_newskiggg.cs",
+              "RelativeDocumentMoniker": "CrudPract-mvc\\Migrations\\20251022190558_newskiggg.cs",
+              "ToolTip": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Migrations\\20251022190558_newskiggg.cs",
+              "RelativeToolTip": "CrudPract-mvc\\Migrations\\20251022190558_newskiggg.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T19:05:59.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Department.cs",
+              "DocumentMoniker": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "CrudPract-mvc\\Models\\Department.cs",
+              "ToolTip": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Models\\Department.cs",
+              "RelativeToolTip": "CrudPract-mvc\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T13:40:47.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Skill.cs",
+              "DocumentMoniker": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Models\\Skill.cs",
+              "RelativeDocumentMoniker": "CrudPract-mvc\\Models\\Skill.cs",
+              "ToolTip": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Models\\Skill.cs",
+              "RelativeToolTip": "CrudPract-mvc\\Models\\Skill.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T12:13:11.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Views\\Employee\\Edit.cshtml",
+              "RelativeDocumentMoniker": "CrudPract-mvc\\Views\\Employee\\Edit.cshtml",
+              "ToolTip": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Views\\Employee\\Edit.cshtml",
+              "RelativeToolTip": "CrudPract-mvc\\Views\\Employee\\Edit.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAuwEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T18:48:43.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeSkill.cs",
+              "DocumentMoniker": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Models\\EmployeeSkill.cs",
+              "RelativeDocumentMoniker": "CrudPract-mvc\\Models\\EmployeeSkill.cs",
+              "ToolTip": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Models\\EmployeeSkill.cs",
+              "RelativeToolTip": "CrudPract-mvc\\Models\\EmployeeSkill.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T12:16:18.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SkillController.cs",
+              "DocumentMoniker": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Controllers\\SkillController.cs",
+              "RelativeDocumentMoniker": "CrudPract-mvc\\Controllers\\SkillController.cs",
+              "ToolTip": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Controllers\\SkillController.cs",
+              "RelativeToolTip": "CrudPract-mvc\\Controllers\\SkillController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T12:30:19.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Views\\Skill\\Create.cshtml",
+              "RelativeDocumentMoniker": "CrudPract-mvc\\Views\\Skill\\Create.cshtml",
+              "ToolTip": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Views\\Skill\\Create.cshtml",
+              "RelativeToolTip": "CrudPract-mvc\\Views\\Skill\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T13:18:53.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20251022183832_newskilll.cs",
+              "DocumentMoniker": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Migrations\\20251022183832_newskilll.cs",
+              "RelativeDocumentMoniker": "CrudPract-mvc\\Migrations\\20251022183832_newskilll.cs",
+              "ToolTip": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Migrations\\20251022183832_newskilll.cs",
+              "RelativeToolTip": "CrudPract-mvc\\Migrations\\20251022183832_newskilll.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T18:38:32.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "20251022183429_newsk.cs",
+              "DocumentMoniker": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Migrations\\20251022183429_newsk.cs",
+              "RelativeDocumentMoniker": "CrudPract-mvc\\Migrations\\20251022183429_newsk.cs",
+              "ToolTip": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Migrations\\20251022183429_newsk.cs",
+              "RelativeToolTip": "CrudPract-mvc\\Migrations\\20251022183429_newsk.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T18:34:29.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Views\\Skill\\Edit.cshtml",
+              "RelativeDocumentMoniker": "CrudPract-mvc\\Views\\Skill\\Edit.cshtml",
+              "ToolTip": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Views\\Skill\\Edit.cshtml",
+              "RelativeToolTip": "CrudPract-mvc\\Views\\Skill\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T13:19:15.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "20251022182833_newskill.cs",
+              "DocumentMoniker": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Migrations\\20251022182833_newskill.cs",
+              "RelativeDocumentMoniker": "CrudPract-mvc\\Migrations\\20251022182833_newskill.cs",
+              "ToolTip": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Migrations\\20251022182833_newskill.cs",
+              "RelativeToolTip": "CrudPract-mvc\\Migrations\\20251022182833_newskill.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T18:28:33.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Views\\Skill\\Delete.cshtml",
+              "RelativeDocumentMoniker": "CrudPract-mvc\\Views\\Skill\\Delete.cshtml",
+              "ToolTip": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Views\\Skill\\Delete.cshtml",
+              "RelativeToolTip": "CrudPract-mvc\\Views\\Skill\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T13:19:30.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Views\\Skill\\Index.cshtml",
+              "RelativeDocumentMoniker": "CrudPract-mvc\\Views\\Skill\\Index.cshtml",
+              "ToolTip": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Views\\Skill\\Index.cshtml",
+              "RelativeToolTip": "CrudPract-mvc\\Views\\Skill\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T13:18:02.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Views\\Department\\Edit.cshtml",
+              "RelativeDocumentMoniker": "CrudPract-mvc\\Views\\Department\\Edit.cshtml",
+              "ToolTip": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Views\\Department\\Edit.cshtml",
+              "RelativeToolTip": "CrudPract-mvc\\Views\\Department\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T13:20:35.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "CrudPract-mvc\\Controllers\\DepartmentController.cs",
+              "ToolTip": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "CrudPract-mvc\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAEwC0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T12:29:58.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20251022181035_newEmpl.cs",
+              "DocumentMoniker": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Migrations\\20251022181035_newEmpl.cs",
+              "RelativeDocumentMoniker": "CrudPract-mvc\\Migrations\\20251022181035_newEmpl.cs",
+              "ToolTip": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Migrations\\20251022181035_newEmpl.cs",
+              "RelativeToolTip": "CrudPract-mvc\\Migrations\\20251022181035_newEmpl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T18:10:36.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Views\\Department\\Create.cshtml",
+              "RelativeDocumentMoniker": "CrudPract-mvc\\Views\\Department\\Create.cshtml",
+              "ToolTip": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Views\\Department\\Create.cshtml",
+              "RelativeToolTip": "CrudPract-mvc\\Views\\Department\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T13:20:08.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Views\\Department\\Index.cshtml",
+              "RelativeDocumentMoniker": "CrudPract-mvc\\Views\\Department\\Index.cshtml",
+              "ToolTip": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Views\\Department\\Index.cshtml",
+              "RelativeToolTip": "CrudPract-mvc\\Views\\Department\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T13:05:20.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "CrudPract-mvc\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "CrudPract-mvc\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T12:18:35.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Views\\Department\\Delete.cshtml",
+              "RelativeDocumentMoniker": "CrudPract-mvc\\Views\\Department\\Delete.cshtml",
+              "ToolTip": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Views\\Department\\Delete.cshtml",
+              "RelativeToolTip": "CrudPract-mvc\\Views\\Department\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T13:21:00.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\appsettings.json",
+              "RelativeDocumentMoniker": "CrudPract-mvc\\appsettings.json",
+              "ToolTip": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\appsettings.json",
+              "RelativeToolTip": "CrudPract-mvc\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-22T12:21:56.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20251022134328_deptName.cs",
+              "DocumentMoniker": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Migrations\\20251022134328_deptName.cs",
+              "RelativeDocumentMoniker": "CrudPract-mvc\\Migrations\\20251022134328_deptName.cs",
+              "ToolTip": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Migrations\\20251022134328_deptName.cs",
+              "RelativeToolTip": "CrudPract-mvc\\Migrations\\20251022134328_deptName.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T13:43:29.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "20251022122846_initialCreate.cs",
+              "DocumentMoniker": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Migrations\\20251022122846_initialCreate.cs",
+              "RelativeDocumentMoniker": "CrudPract-mvc\\Migrations\\20251022122846_initialCreate.cs",
+              "ToolTip": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Migrations\\20251022122846_initialCreate.cs",
+              "RelativeToolTip": "CrudPract-mvc\\Migrations\\20251022122846_initialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T12:28:47.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CrudPract-mvc\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CrudPract-mvc\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T12:28:01.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CrudPract-mvc.csproj",
+              "DocumentMoniker": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\CrudPract-mvc.csproj",
+              "RelativeDocumentMoniker": "CrudPract-mvc\\CrudPract-mvc.csproj",
+              "ToolTip": "D:\\FossTech-Mantu(Practice)\\CrudPract-mvc\\CrudPract-mvc\\CrudPract-mvc.csproj",
+              "RelativeToolTip": "CrudPract-mvc\\CrudPract-mvc.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-22T12:18:14.997Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+﻿@model CrudPract_mvc.Models.Employee
+
+@{
+    ViewData["Title"] = "Employee Details";
+}
+
+<h2>Employee Details</h2>
+
+<p><strong>Name:</strong> @Model.Name</p>
+<p><strong>Department:</strong> @Model.Department?.DeptName</p>
+<p><strong>Skills:</strong> @string.Join(", ", Model.EmployeeSkills.Select(s => s.Skill.SkillName))</p>
+
+@if (!string.IsNullOrEmpty(Model.ProfileImage))
+{
+    <p><strong>Profile Image:</strong></p>
+    <img src="~/@Model.ProfileImage" width="100" height="100" style="border-radius:50%" />
+}
+
+<br />
+<a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">Edit</a>
+<a asp-action="Index" class="btn btn-secondary">Back to List</a>

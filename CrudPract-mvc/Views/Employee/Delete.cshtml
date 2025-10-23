@@ -1,0 +1,23 @@
+﻿@model CrudPract_mvc.Models.Employee
+
+@{
+    ViewData["Title"] = "Delete Employee";
+}
+
+<h3>Are you sure you want to delete this employee?</h3>
+
+<div>
+    <h4>@Model.Name</h4>
+    <p><strong>Department:</strong> @Model.Department?.DeptName</p>
+    @if (!string.IsNullOrEmpty(Model.ProfileImage))
+    {
+        <img src="~/@Model.ProfileImage" width="80" height="80" style="border-radius:50%" />
+    }
+</div>
+
+<form asp-action="DeleteConfirmed" method="post">
+    <input type="hidden" asp-for="Id" />
+    <br />
+    <button type="submit" class="btn btn-danger">Confirm Delete</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>
